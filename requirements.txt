@@ -1,0 +1,14 @@
+flask
+flask-cors
+python-dotenv
+
+langchain
+langchain-community
+langchain-openai
+
+chromadb
+tiktoken
+wikipedia
+
+requests
+beautifulsoup4
